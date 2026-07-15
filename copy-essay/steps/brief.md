@@ -12,6 +12,13 @@ If the user wants essays in Shreyas's voice, treat the following as binding defa
 
 Work through these phases in order. Ask 2-4 focused questions at a time, wait for answers, then proceed.
 
+Before Phase 1, run an Enzyme context pass if the user gives you a topic, notes, or even a rough phrase:
+- run `enzyme petri --query "<essay topic or notes>"`
+- use the returned catalyst language to compose 1-3 `enzyme catalyze` queries
+- prefer `explore` when the essay is still taking shape
+- use the results to recover prior notes, tensions, thinkers, and phrasing from the vault so your questions are sharper and less generic
+- if you surface prior conclusions, present them as continuity, not as fresh brainstorming
+
 ### Phase 1: Core Intent
 - What's the central argument or insight you want readers to walk away with?
 - Is there a position you're taking, or are you exploring uncertainty?
@@ -122,6 +129,7 @@ After completing the question flow, generate an `essay-brief.md` file with this 
 - **Save the raw material.** Later stages may need to reference the original notes.
 - **Import voice rules explicitly.** If the user wants Shreyas-style writing, summarize the non-negotiables inside the brief so later steps cannot ignore them.
 - **Capture local sourcing preference.** If the essay should use saved clippings, record that explicitly so outline and draft know whether to search the local corpus.
+- **Use Enzyme to improve the brief.** Recover relevant vault context proactively so the brief captures not just what the user says now, but what they have already been thinking toward.
 
 ---
 

@@ -46,19 +46,28 @@ Ask for (or confirm access to):
 - The essay outline (if it exists)
 - Any raw notes not captured in the brief
 
-If the brief enables local references, retrieve them before drafting:
-- ensure the `clippings` collection exists for `/Users/shreyas/Desktop/Shreyas Personal/Clippings`; if needed, run `qmd collection add "/Users/shreyas/Desktop/Shreyas Personal/Clippings" --name clippings --mask "**/*.md"`
-- if `qmd` warns that documents still need vectors, run `qmd embed -c clippings` before relying on semantic matches
-- run `qmd query "<essay topic or subtopic>" -c clippings --files -n 8`
-- if needed, run `qmd search "<essay topic or phrase>" -c clippings --files -n 8`
-- fetch only the useful passages with `qmd get <qmd://...file...>[:line] -l <N>`
-- keep the source set compact: usually 3-8 candidates, and often fewer in the final draft
+If the brief enables local references, retrieve the minimum needed to write a properly supported draft before drafting:
+- first run Enzyme against the essay topic, synthesis, and any named thinkers or examples from the vault:
+  - `enzyme petri --query "<essay topic or synthesis>"`
+  - use catalyst language to compose `enzyme catalyze` queries
+  - prefer `continuity` when grounding the piece in the user's prior conclusions and `reference` when mining examples or supporting passages from the vault
+  - keep the Enzyme result set compact and only bring forward material that strengthens the throughline
+- if the brief calls for clippings, keep that inside Enzyme too:
+  - apply or index `/Users/shreyas/Desktop/Shreyas Files/Clippings` into Enzyme if needed
+  - run `enzyme petri --query "<essay topic or subtopic>"` to get better catalyst language
+  - search clippings with catalyst-informed `enzyme catalyze` queries
+  - prefer the `reference` register when mining examples or quotable material
+  - keep the source set compact: usually 3-8 candidates, and often fewer in the final draft
 
 Use local references with these defaults:
 - interwoven inside the prose, not broken out into a bibliography
+- if a reference needs to be explicit on the page, prefer a short block quote placed directly after the paragraph it supports
+- for a full-length essay, default to at least 10 explicit block-quote references unless the brief or user says otherwise
 - paraphrase first
 - short direct quotes only when the wording is unusually sharp or worth preserving exactly
 - sources support the essay's argument and voice; they do not become the main event
+- include the strongest already-available references in the draft when they materially strengthen a claim, example, or framing move
+- avoid doing an exhaustive quote-hunt, hyperlinking sweep, or ornamental citation pass here unless the user explicitly asks; that cleanup and completion work is primarily a late-stage job once the draft is stable
 
 ### 2. Confirm Before Writing
 
@@ -84,7 +93,7 @@ Follow the outline section by section. For each section:
 - Respect the word count target (approximately)
 - End with the transition or tension specified
 - Embed visual callouts where appropriate: `[IMAGE: description]`, `[PULL QUOTE: "text"]`
-- Weave in local references only where they sharpen the point already being made
+- Weave in local references where they sharpen the point already being made, especially when the argument would otherwise feel under-evidenced or too free-floating
 
 If `essay-dialectic.md` exists, also:
 - Let the synthesis shape the essay's deepest claim, not just its surface phrasing
@@ -100,6 +109,15 @@ If you're unsure about something, mark it:
 - `[?? Voice drift here—revisit]`
 
 This helps the revision stage.
+
+### 5. Stage Remaining Reference Enrichment
+
+If you notice places where the essay would benefit from added weight beyond the references already included, mark them lightly rather than stopping the draft:
+- `[REF: likely clipping or note about X]`
+- `[QUOTE: likely short line supporting Y]`
+- `[LINK: maybe crosslink note on Z]`
+
+These markers are prompts for the late-stage reference pass. The first draft should already carry its essential support, but it does not need to exhaustively decorate or substantiate every edge.
 
 ---
 
@@ -144,8 +162,12 @@ Generate the full essay with:
 - **Use the dialectic as pressure, not decoration.** The synthesis and objections should alter the draft's actual moves.
 - **Match the voice sample.** Read it before writing. Let it tune your ear.
 - **Honor the Shreyas voice profile when relevant.** Open with tension, keep the stance sharp, preserve color and specificity, weave in internet culture and niche references naturally, and do not resolve the ending too neatly.
+- **Use Enzyme for continuity before invention.** If the vault already contains a live phrasing, example, or tension, prefer recovering and sharpening it over fabricating a generic replacement.
 - **Use sources as support, not as scaffolding.** If a source starts steering the essay too much, cut it back.
 - **Prefer paraphrase over quotation.** Quote only when the exact wording genuinely improves the piece.
+- **Prefer block-quote references over footnote-like clutter.** If you need an explicit reference on the page, use a short block quote near the relevant passage.
+- **Hit the reference floor when the essay is long enough.** A full-length essay should usually leave `draft` with most of its eventual 10 block-quote references already in place.
+- **Draft with real support, then finish references later.** Add the references the piece already needs in order to persuade; save exhaustive cleanup, extra hyperlinking, and optional enrichment for late stage.
 - **Don't over-polish.** This is a first draft. Momentum matters more than perfection.
 - **Mark your doubts.** The revision stage needs to know where you struggled.
 - **Hit the structure.** If you deviate from the outline, flag it and explain why.

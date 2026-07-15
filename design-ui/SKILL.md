@@ -1,6 +1,6 @@
 ---
 name: design-ui
-description: Create new distinctive, production-grade frontend interfaces from scratch or through substantial redesign. Use when the user asks to build web components, pages, artifacts, posters, or applications. Default build skill for net-new UI work. Not for audits, design-system normalization, final polish passes, or single-dimension tweaks like typography, layout, or color only.
+description: "Build or substantially redesign frontend UI. Use for net-new pages, components, apps, posters, or artifacts. Not for audits, small polish, copy-only edits, or single-axis fixes like color/type/layout."
 license: Apache 2.0. Based on Anthropic's design-ui skill. See NOTICE.md for attribution.
 ---
 

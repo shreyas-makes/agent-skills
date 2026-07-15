@@ -1,6 +1,6 @@
 ---
 name: copy-ads
-description: "When the user needs paid-ad creative only: generate, iterate, validate, or scale ad copy variations for channels like Google, Meta, LinkedIn, X, or TikTok. Distinct from page copy, release notes, and in-product UX writing. Use copy-ads when you need ad assets, not the campaign plan."
+description: "Write paid-ad copy variants for Google, Meta, LinkedIn, X, or TikTok. Use for ad creative generation, iteration, or validation. Not for landing pages, release notes, UX copy, or campaign strategy."
 license: MIT
 metadata:
   version: 1.0.0

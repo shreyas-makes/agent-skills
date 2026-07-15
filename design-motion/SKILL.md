@@ -1,6 +1,6 @@
 ---
 name: design-motion
-description: Review a feature and enhance it with purposeful animations, micro-interactions, and motion effects that improve usability and delight.
+description: "Add or refine UI motion in an existing frontend. Use for transitions, micro-interactions, scroll effects, or animation timing. Not for static layout, copy, or performance-only work."
 user-invocable: true
 args:
   - name: target

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD to Plan"
+  short_description: "Break down a PRD into phased tracer-bullet vertical slices."
+  default_prompt: "Break this PRD into a multi-phase implementation plan using tracer-bullet vertical slices. Propose phase titles + user stories, confirm granularity with me, then save the approved plan to ./plans/<feature-name>.md."

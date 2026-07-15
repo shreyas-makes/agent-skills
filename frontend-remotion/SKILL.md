@@ -1,6 +1,6 @@
 ---
 name: frontend-remotion
-description: Best practices for Remotion - Video creation in React
+description: "Apply Remotion-specific React video best practices. Use when editing or reviewing Remotion compositions, timelines, rendering, audio, or generated video code. Not for general React UI."
 metadata:
   tags: remotion, video, react, animation, composition
 ---

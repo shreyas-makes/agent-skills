@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write a PRD"
+  short_description: "Interview deeply and draft PRD issues"
+  default_prompt: "Use this skill to interview stakeholders thoroughly, align on design and testing decisions, and produce a complete PRD as a GitHub issue draft."

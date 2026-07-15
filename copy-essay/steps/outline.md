@@ -37,11 +37,18 @@ Ask the user to paste their `essay-brief.md` or confirm you have access to it. I
 - Target length
 - Whether local clippings should be used for support or framing
 
+If the essay draws on the user's vault, prior notes, or personal knowledge work, run Enzyme before finalizing the outline:
+- run `enzyme petri --query "<essay topic, synthesis, or structural question>"`
+- use catalyst phrases to compose `enzyme catalyze` queries for examples, prior conclusions, and essay-relevant material
+- use `continuity` when the outline should reflect established thinking and `reference` when reserving slots for support or examples
+- reserve structural slots only for the strongest vault material; do not force note references into every section
+
 If the brief says to use local references, query the Clippings corpus before finalizing the outline:
-- ensure the `clippings` collection exists: `qmd collection add "/Users/shreyas/Desktop/Shreyas Personal/Clippings" --name clippings --mask "**/*.md"` if needed
-- if `qmd` warns that documents still need vectors, run `qmd embed -c clippings` before leaning on semantic results
-- search with `qmd query "<essay topic or subtopic>" -c clippings --files -n 8`
-- fall back to `qmd search "<essay topic or phrase>" -c clippings --files -n 8` if semantic results are weak
+- keep retrieval inside Enzyme rather than switching tools
+- if needed, apply or index `/Users/shreyas/Desktop/Shreyas Files/Clippings` into Enzyme before relying on semantic results
+- run `enzyme petri --query "<essay topic or subtopic>"` first to get catalyst language
+- search clippings with catalyst-informed `enzyme catalyze` queries
+- prefer the `reference` register when looking for support or quotable material
 - select only the strongest 3-8 candidates and use them to reserve structural slots where references would naturally help
 
 ### 2. Propose the Structure
@@ -158,6 +165,7 @@ Generate an `essay-outline.md` file:
 - **Name the throughline.** If you can't, the structure isn't ready.
 - **Sections need purpose.** "Background" isn't a purpose. "Establish why the obvious solution fails" is.
 - **Use sources surgically.** Reserve reference slots only where they sharpen the argument. Do not force one source per section.
+- **Use Enzyme for vault continuity.** If the essay comes out of the user's own notes, the outline should reflect that remembered trajectory instead of starting from zero.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
 name: design-critique
-description: Evaluate design effectiveness from a product and UX perspective. Focus on hierarchy, information architecture, affordance, emotional resonance, and overall design judgment. For comprehensive diagnostics, prefer design-audit, which now includes these critique dimensions.
+description: "Give a focused product/UX design critique. Use for judgment on hierarchy, IA, affordance, and emotional fit. Not for implementation, broad audits, or visual polish passes."
 user-invocable: true
 args:
   - name: area

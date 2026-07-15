@@ -1,6 +1,6 @@
 ---
 name: design-quiet
-description: Tone down overly bold or visually aggressive designs. Reduces intensity while maintaining design quality and impact.
+description: "Reduce visual intensity in an existing UI. Use when the user says it is too loud, aggressive, busy, flashy, or distracting. Not for minimal redesign from scratch."
 user-invocable: true
 args:
   - name: target

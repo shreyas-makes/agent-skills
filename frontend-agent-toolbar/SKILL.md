@@ -1,6 +1,6 @@
 ---
 name: frontend-agent-toolbar
-description: Add Agentation visual feedback toolbar to a Next.js project
+description: "Add the Agentation visual feedback toolbar to a Next.js project. Use only when the user names Agentation or asks for that toolbar. Not for generic agent UI or debugging tools."
 ---
 
 # Agentation Setup

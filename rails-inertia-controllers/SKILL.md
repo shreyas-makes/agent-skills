@@ -1,11 +1,6 @@
 ---
 name: rails-inertia-controllers
-description: >-
-  ALWAYS `render inertia: { key: data }` to pass data as props — instance variables are NOT auto-passed
-  (only rails-inertia-alba does that). Rails controller patterns for Inertia.js: render inertia, prop types
-  (defer, optional, merge, scroll), shared data, flash, PRG redirects, validation errors. Use when
-  writing controllers that load data, display records, or serve Inertia responses. CRITICAL: external
-  URLs (Stripe/OAuth) MUST use inertia_location, NEVER redirect_to.
+description: "Rails controller patterns for Inertia responses. Use when writing controllers, redirects, flash, shared data, deferred/merged props, or external redirects. Not for React page code."
 ---
 
 # Inertia Rails Controllers

@@ -1,6 +1,6 @@
 ---
 name: design-type
-description: Improve typography by fixing font choices, hierarchy, sizing, weight consistency, and readability. Makes text feel intentional and polished.
+description: "Improve typography in an existing UI. Use for font choice, hierarchy, sizing, line-height, weight, readability, and text rhythm. Not for copywriting or layout-only fixes."
 user-invocable: true
 args:
   - name: target

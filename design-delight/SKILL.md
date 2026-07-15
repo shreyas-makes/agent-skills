@@ -1,6 +1,6 @@
 ---
 name: design-delight
-description: Add moments of joy, personality, and unexpected touches that make interfaces memorable and enjoyable to use. Elevates functional to delightful.
+description: "Add small delightful interaction/content details to an existing UI. Use when the user asks for personality, surprise, or delight. Not for core usability, accessibility, or visual redesign."
 user-invocable: true
 args:
   - name: target

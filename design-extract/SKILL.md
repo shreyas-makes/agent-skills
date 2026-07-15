@@ -1,6 +1,6 @@
 ---
 name: design-extract
-description: Extract and consolidate reusable components, design tokens, and patterns into your design system. Identifies opportunities for systematic reuse and enriches your component library.
+description: "Extract reusable UI components, tokens, or patterns from existing frontend code. Use for design-system consolidation. Not for one-off styling, product critique, or new page design."
 user-invocable: true
 args:
   - name: target

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Raindrop Sync"
+  short_description: "Import Raindrop URLs into Obsidian clippings"
+  default_prompt: "Use $tool-raindrop-sync to import this Raindrop bookmark URL list into my Obsidian Clippings folder, then rerun any failures if needed."
+
+policy:
+  allow_implicit_invocation: true

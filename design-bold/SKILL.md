@@ -1,6 +1,6 @@
 ---
 name: design-bold
-description: Amplify safe or boring designs to make them more visually interesting and stimulating. Increases impact while maintaining usability.
+description: "Make an existing UI visually bolder. Use when the user explicitly says the design is too safe, boring, flat, or needs more impact. Not for audits, accessibility fixes, or new product design."
 user-invocable: true
 args:
   - name: target

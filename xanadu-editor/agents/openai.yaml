@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xanadu Editor"
+  short_description: "Launch local Xanadu draft editor"
+  default_prompt: "Use $xanadu-editor to open this rough draft in the local finishing editor."

@@ -1,10 +1,6 @@
 ---
 name: rails-inertia-pages
-description: >-
-  Page components, persistent layouts, Link/router navigation, Head, Deferred, WhenVisible, InfiniteScroll,
-  and URL-driven state for Inertia Rails. React examples inline; Vue and Svelte equivalents in references.
-  Use when building pages, adding navigation, implementing persistent layouts, infinite scroll, lazy-loaded
-  sections, or working with client-side Inertia APIs (router.reload, router.replaceProp, prefetching).
+description: "Build Inertia Rails page components. Use for layouts, Link/router navigation, Head, Deferred, WhenVisible, InfiniteScroll, and URL-driven state. Not for controllers or forms."
 ---
 
 # Inertia Rails Pages

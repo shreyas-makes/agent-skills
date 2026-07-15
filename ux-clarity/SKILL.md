@@ -1,6 +1,6 @@
 ---
 name: ux-clarity
-description: Improve interface microcopy only: labels, buttons, instructions, helper text, validation, success, error, and empty-state copy. Use for clarity at the interaction level. Not for page-level marketing copy or full onboarding flow design.
+description: "Improve interface microcopy only: labels, buttons, instructions, helper text, validation, success, error, and empty-state copy. Use for clarity at the interaction level. Not for page-level marketing copy or full onboarding flow design."
 user-invocable: true
 args:
   - name: target

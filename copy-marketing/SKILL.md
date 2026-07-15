@@ -1,8 +1,6 @@
 ---
 name: copy-marketing
-description: When the user wants persuasive page-level marketing copy for websites and landing pages — homepage, pricing, feature, about, or product pages. Also use for headlines, value props, taglines, and CTA copy tied to a page. Not for paid-ad variants, release notes, or in-product microcopy.
-metadata:
-  version: 1.1.0
+description: "Write page-level marketing copy for websites or landing pages: headlines, value props, CTAs, feature/about/pricing copy. Not for ads, release notes, UX microcopy, or essays."
 ---
 
 # Copywriting

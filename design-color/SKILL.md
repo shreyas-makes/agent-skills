@@ -1,6 +1,6 @@
 ---
 name: design-color
-description: Add strategic color to features that are too monochromatic or lack visual interest. Makes interfaces more engaging and expressive.
+description: "Improve color in an existing UI. Use when the user asks for palette, contrast, accent, semantic color, or monochrome fixes. Not for layout, typography, motion, or broad redesign."
 user-invocable: true
 args:
   - name: target

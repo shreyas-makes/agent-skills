@@ -1,6 +1,6 @@
 ---
 name: ux-resilience
-description: Improve interface resilience through better error handling, i18n support, text overflow handling, and edge case management. Makes interfaces robust and production-ready.
+description: "Improve frontend resilience. Use for UI error states, i18n, text overflow, empty/loading states, and edge-case rendering. Not for backend error handling or visual polish."
 user-invocable: true
 args:
   - name: target

@@ -1,6 +1,6 @@
 ---
 name: frontend-advanced
-description: Push interfaces past conventional limits with technically ambitious implementations. Whether that's a shader, a 60fps virtual table, spring physics on a dialog, or scroll-driven reveals — make users ask "how did they do that?"
+description: "Implement technically ambitious frontend effects. Use when explicitly asked for shaders, complex animation, virtualized performance, scroll choreography, or advanced interaction. Not for ordinary UI."
 user-invocable: true
 args:
   - name: target

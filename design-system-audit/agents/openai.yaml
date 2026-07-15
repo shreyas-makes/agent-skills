@@ -1,0 +1,4 @@
+interface:
+  display_name: "design-audit"
+  short_description: "Tokenize UI and prevent design drift"
+  default_prompt: "Use $design-audit to audit this app and enforce a tokenized design system."

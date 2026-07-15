@@ -1,6 +1,6 @@
 ---
 name: design-layout
-description: Improve layout, spacing, and visual rhythm. Fixes monotonous grids, inconsistent spacing, and weak visual hierarchy to create intentional compositions.
+description: "Fix layout, spacing, grid, alignment, and visual rhythm in an existing UI. Use for composition problems only. Not for color, copy, motion, or design-system audits."
 user-invocable: true
 args:
   - name: target

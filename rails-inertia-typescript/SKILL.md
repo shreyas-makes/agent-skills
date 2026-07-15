@@ -1,9 +1,6 @@
 ---
 name: rails-inertia-typescript
-description: >-
-  TypeScript type safety for Inertia Rails (React, Vue, Svelte): shared props, flash, and errors via InertiaConfig
-  module augmentation in globals.d.ts. Use when setting up TypeScript types, configuring shared props typing, fixing
-  TS2344 or TS2339 errors in Inertia components, or adding new shared data.
+description: "TypeScript typing for Inertia Rails shared props, flash, errors, and generated prop types. Use for globals.d.ts, TS2344/TS2339 fixes, or typed shared data."
 ---
 
 # Inertia Rails TypeScript Setup

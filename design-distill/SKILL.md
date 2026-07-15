@@ -1,6 +1,6 @@
 ---
 name: design-distill
-description: Strip designs to their essence by removing unnecessary complexity. Great design is simple, powerful, and clean.
+description: "Simplify an existing UI by removing visual or interaction clutter. Use when the user asks to distill, simplify, declutter, or reduce complexity. Not for adding features or premium styling."
 user-invocable: true
 args:
   - name: target

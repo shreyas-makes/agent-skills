@@ -1,11 +1,6 @@
 ---
 name: rails-inertia-setup
-description: >-
-  One-time project initializer for Inertia Rails skills. Detects stack and frontend framework
-  (React/Vue/Svelte) from Gemfile and package.json, offers to install recommended deps
-  (rails-inertia-alba, js-routes, pagy, shadcn), and generates a CLAUDE.md section that configures
-  which skill patterns apply. Use when first installing these skills, bootstrapping a new
-  Inertia Rails project, or when the stack changes.
+description: "One-time setup for Inertia Rails projects. Use to detect stack/framework, install recommended deps, and generate config. Not for ordinary feature implementation."
 ---
 
 # Inertia Rails Project Setup

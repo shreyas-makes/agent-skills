@@ -1,6 +1,6 @@
 ---
 name: design-systematic
-description: Systems-first frontend design engineering for teams that want strict visual rules, component architecture, and measurable implementation discipline. Use when standardizing how UI should be built across a codebase. Not the default for one-off page design, style exploration, audits, or small visual tweaks.
+description: "Standardize frontend UI implementation across a codebase. Use for component architecture, design tokens, strict visual rules, and measurable UI discipline. Not for one-off page design or audits."
 ---
 
 # High-Agency Frontend Skill
