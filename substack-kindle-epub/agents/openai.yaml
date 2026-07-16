@@ -1,0 +1,4 @@
+interface:
+  display_name: "Substack Kindle EPUB"
+  short_description: "Build Kindle-safe EPUBs from Substack"
+  default_prompt: "Use $substack-kindle-epub to build a Kindle-safe EPUB from this Substack archive URL."
